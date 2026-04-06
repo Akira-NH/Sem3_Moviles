@@ -32,6 +32,20 @@ class SlideshowFragment : Fragment() {
         val circulo = root.findViewById<View>(R.id.circuloAnimado)
 
         val animator = ObjectAnimator.ofFloat(circulo, "translationX", 0f, 500f)
+        //---------------------------------
+        //Movimiento Vertical
+        //val animator = ObjectAnimator.ofFloat(circulo, "translationY", 0f, 500f)
+        //--------------------------------
+        //Movimiento diagonal
+        //val animX = ObjectAnimator.ofFloat(circulo, "translationX", 0f, 500f)
+        //val animY = ObjectAnimator.ofFloat(circulo, "translationY", 0f, 500f)
+
+        //animX.duration = 1000
+        //animY.duration = 1000
+
+        //animX.start()
+        //animY.start()
+        //----------------------------------
         animator.duration = 1000
         animator.repeatMode = ObjectAnimator.REVERSE
         animator.repeatCount = ObjectAnimator.INFINITE
